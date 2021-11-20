@@ -1,4 +1,4 @@
-# Sumário #
+# Etapas do Projeto #
 
 ----
 
@@ -13,7 +13,7 @@
 
 ----
 
-## 1. dadadsa ##
+## 1. Introdução ##
 Este projeto tem como objetivo....
 
 ## 2. Requisitos do projeto ##
@@ -25,7 +25,7 @@ Lista de requisitos do projeto:
 
 ## 3. Descrição Funcional ##
 Nesta etapa pode ser verificado o diagrama do projeto:
-![texto](imagem).
+![texto da imagem](imagem).
 
 ## 4. Testes ##
 Descrição dos testes
